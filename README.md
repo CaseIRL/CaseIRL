@@ -1,43 +1,28 @@
-<h1 align="center">👋 Hey, I'm Case</h1>
+<h1 align="center">Hello World! I'm Case 👋</h1>
 
 <p align="center">
-  <b>Building code-first game engines, FiveM tools, and everything in between.</b>
+  <b>Independent developer building websites, apps, games, scripts, engines, mods and anything in between.</b>
 </p>
 
 <p align="center">
-  <a href="https://caseirl.dev">
-    <img src="https://img.shields.io/badge/🌐_Website-caseirl.dev-4dcbc2?style=for-the-badge&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://ko-fi.com/case">
-    <img src="https://img.shields.io/badge/☕_Ko--fi-Support-4dcbc2?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" />
-  </a>
+  <a href="https://caseirl.dev"><img src="https://img.shields.io/badge/🌐_Website-caseirl.dev-4dcbc2?style=for-the-badge&logoColor=white" alt="Website" /></a><a href="https://ko-fi.com/case"><img src="https://img.shields.io/badge/☕_Ko--fi-Support-4dcbc2?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
 </p>
 
 ---
 
-### 🧪 What Is This Place?
+---
 
-I build systems when I get curious or annoyed by existing tooling. 
+### Projects
 
-If an engine, framework, or idea doesn't exist the way I want it to, I write it, test it, and drop the source code here. From low-level game engines to production-tested FiveM ecosystems, this is where the code lives.
-
-- 🎮 **Game Tech & Engines:** Dragging my Lua brain into custom engine work with **[modit-engine](https://github.com/caseirl/modit-engine)** (LuaJIT + Raylib).
-- 🕹️ **FiveM & Frameworks:** Powering servers and modules through **[@rig-framework](https://github.com/rig-fivem/rig)** and scripts over at **[@boiidevelopment](https://github.com/boiidevelopent)**.
-- 🎧 **The Stack:** Fueled by caffeine, late-night code sessions, low-level FFI, and trial-and-error.
+| Project | Description |
+| :--- | :--- |
+| **[modit](https://github.com/CaseIRL/modit)** | A lightweight, code-first 2D & 3D framework built on LuaJIT. Designed from the ground up for creating moddable games. |
+| **[rig-fivem](https://github.com/rig-fivem/rig)** | Modular framework and architecture toolkit for FiveM developers. |
+| **[case_retroboy](https://github.com/caseirl/case_retroboy)** | Game & Watch style handheld shell for FiveM running HTML/JS mini-games. |
 
 ---
 
-### 🚀 Flagship Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| ⚡ **[modit-engine](https://github.com/modit-engine/modit)** | Code-first 2D/3D engine built on LuaJIT and Raylib with built-in sandboxed modding. | `Lua` `C` `Raylib` |
-| 🛠️ **[rig-fivem](https://github.com/rig-fivem/rig)** | Modular framework and architecture toolkit for FiveM developers. | `Lua` |
-| 🕹️ **[case_retroboy](https://github.com/caseirl/case_retroboy)** | Game & Watch style handheld shell for FiveM running HTML/JS mini-games. | `Lua` `HTML` `JS` |
-
----
-
-### ⚡ Toolbox
+### Toolbox
 
 ![Lua](https://img.shields.io/badge/Lua%20%2F%20LuaJIT-000080?style=for-the-badge&logo=lua&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
